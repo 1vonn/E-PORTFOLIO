@@ -1,0 +1,90 @@
+.skills-section {
+  background-color: #f9f7ff;
+  padding: 5rem 2rem;
+  text-align: center;
+  color: #4a2fa2;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.8rem;
+}
+
+.skills-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #4a2fa2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  margin-bottom: 3rem;
+}
+
+/* === Layout === */
+.skills-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* === Cards === */
+.skill-card {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 2rem;
+  flex: 1 1 260px;
+  max-width: 320px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.6rem;
+}
+
+.skill-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.skill-card h3 {
+  font-size: 1.3rem;
+  color: #4a2fa2;
+  margin-bottom: 1rem;
+}
+
+/* === Icons === */
+.skill-icons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.skill-icons svg,
+.skill-icons i {
+  color: #7c5cff;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.skill-icons svg:hover,
+.skill-icons i:hover {
+  color: #4a2fa2;
+  transform: scale(1.1);
+}
+
+/* === Description === */
+.skill-card p {
+  font-size: 1.2rem;
+  color: #5e4ca2;
+  line-height: 1.5;
+}
+
+/* === Responsive === */
+@media (max-width: 768px) {
+  .skills-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
