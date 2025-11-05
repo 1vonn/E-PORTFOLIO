@@ -1,0 +1,130 @@
+.contact-page {
+  background-color: #f8f5ff;
+  color: #4a2fa2;
+  text-align: center;
+  padding: 80px 30px;
+  font-family: "Poppins", sans-serif;
+}
+
+.contact-page h2 {
+  font-size: 2.3rem;
+  font-weight: 700;
+  color: #4a2fa2;
+  margin-bottom: 10px;
+}
+
+.contact-intro {
+  font-size: 1rem;
+  color: #3d2c85;
+  margin-bottom: 50px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.6;
+}
+
+
+.contact-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 40px;
+  justify-content: center;
+  align-items: start;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+
+.contact-card {
+  background-color: #fff;
+  padding: 30px 25px;
+  border-radius: 18px;
+  box-shadow: 0 6px 18px rgba(74, 47, 162, 0.15);
+  border: 1px solid rgba(74, 47, 162, 0.08);
+  transition: all 0.3s ease;
+}
+
+.contact-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(74, 47, 162, 0.25);
+}
+
+.contact-card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 20px;
+  color: #4a2fa2;
+  border-bottom: 2px solid #6b4edb;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1rem;
+  margin-bottom: 15px;
+  justify-content: center;
+}
+
+.contact-item a,
+.contact-item span {
+  color: #4a2fa2;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.contact-item a:hover {
+  color: #6b4edb;
+}
+
+.contact-icon {
+  font-size: 1.2rem;
+  color: #6b4edb;
+}
+
+
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.social-btn {
+  background-color: #4a2fa2;
+  color: #fff;
+  padding: 10px 18px;
+  border-radius: 10px;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.social-btn:hover {
+  background-color: #6b4edb;
+  transform: scale(1.05);
+}
+
+/* RESPONSIVE DESIGN  */
+@media (max-width: 768px) {
+  .contact-page {
+    padding: 60px 20px;
+  }
+
+  .contact-page h2 {
+    font-size: 2rem;
+  }
+
+  .contact-card {
+    padding: 25px;
+  }
+
+  .contact-item {
+    font-size: 0.95rem;
+  }
+}
