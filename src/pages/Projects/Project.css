@@ -1,0 +1,235 @@
+
+.projects-page {
+  background-color: #f8f5ff;
+  color: #4a2fa2;
+  padding: 80px 40px;
+  min-height: 100vh;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+}
+
+.projects-page h2 {
+  font-size: 2.3rem;
+  font-weight: 700;
+  color: #4a2fa2;
+  margin-bottom: 60px;
+  position: relative;
+}
+
+.projects-page h2::after {
+  content: "";
+  display: block;
+  width: 100px;
+  height: 3px;
+  background-color: #6b4edb;
+  margin: 12px auto 0;
+  border-radius: 6px;
+}
+
+
+.projects-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+  gap: 70px; /* more breathing room */
+  justify-content: center;
+  align-items: stretch;
+  margin-top: 30px;
+  max-width: 1300px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+.project-card {
+  background: #ffffff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(74, 47, 162, 0.15);
+  transition: all 0.35s ease;
+  position: relative;
+  border: 1px solid rgba(74, 47, 162, 0.1);
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 30px rgba(74, 47, 162, 0.25);
+}
+
+
+.featured {
+  border: 2px solid #4a2fa2;
+  box-shadow: 0 0 30px rgba(74, 47, 162, 0.25);
+  transform: scale(1.02);
+}
+
+.featured:hover {
+  transform: scale(1.05);
+}
+
+.featured::before {
+  content: "⭐ Featured Project";
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  background-color: #4a2fa2;
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 500;
+  padding: 6px 12px;
+  border-radius: 8px;
+  letter-spacing: 0.4px;
+  z-index: 1;
+}
+
+
+.project-image {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+  cursor: zoom-in;
+  border-bottom: 1px solid rgba(74, 47, 162, 0.1);
+}
+
+.project-card:hover .project-image {
+  transform: scale(1.05);
+}
+
+.project-content {
+  padding: 25px 28px 30px;
+  text-align: left;
+}
+
+.project-content h3 {
+  color: #4a2fa2;
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.project-overview {
+  font-size: 1rem;
+  color: #3d2c85;
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+.project-features {
+  list-style: none;
+  padding-left: 0;
+  margin: 12px 0 18px;
+}
+
+.project-features li {
+  color: #4a2fa2;
+  font-size: 0.95rem;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+
+.project-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.project-btn {
+  background-color: #4a2fa2;
+  color: #fff;
+  padding: 10px 16px;
+  border-radius: 10px;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+.project-btn:hover {
+  background-color: #6b4edb;
+  transform: scale(1.05);
+}
+
+/*  make "View Live" button softer purple */
+.project-btn:nth-child(2) {
+  background-color: #6b4edb;
+}
+
+.project-btn:nth-child(2):hover {
+  background-color: #8c72ff;
+}
+
+/*  ZOOM OVERLAY CUSTOM THEME  */
+[data-rmiz-modal-overlay="visible"] {
+  background-color: rgba(74, 47, 162, 0.85) !important;
+  backdrop-filter: blur(5px);
+  transition: background-color 0.3s ease-in-out;
+}
+
+[data-rmiz-modal-content="visible"] img {
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.25);
+  border-radius: 12px;
+  transition: transform 0.3s ease-in-out, opacity 0.3s ease-in-out;
+}
+
+/* Smooth scale animation on zoom in/out */
+[data-rmiz-modal-content="hidden"] img {
+  transform: scale(0.9);
+  opacity: 0;
+}
+
+/*  RESPONSIVENESS  */
+@media (max-width: 1024px) {
+  .projects-container {
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 50px;
+  }
+}
+
+@media (max-width: 768px) {
+  .projects-page {
+    padding: 60px 25px;
+  }
+
+  .projects-page h2 {
+    font-size: 2rem;
+  }
+
+  .project-image {
+    height: 200px;
+  }
+
+  .project-content h3 {
+    font-size: 1.2rem;
+  }
+
+  .project-overview {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .project-card {
+    border-radius: 14px;
+  }
+
+  .project-content {
+    padding: 18px;
+  }
+
+  .featured::before {
+    font-size: 0.75rem;
+    padding: 4px 9px;
+  }
+
+  .project-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
