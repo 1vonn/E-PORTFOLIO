@@ -1,0 +1,148 @@
+.about-page {
+  max-width: 950px;
+  margin: 80px auto;
+  padding: 20px;
+  color: #4a2fa2;
+  line-height: 1.6;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f8f5ff;
+}
+
+
+.about-card {
+  background-color: #ffffff;
+  border-radius: 14px;
+  padding: 25px 30px;
+  margin-bottom: 30px;
+  box-shadow: 0 6px 14px rgba(74, 47, 162, 0.1);
+  border: 1px solid rgba(74, 47, 162, 0.1);
+  transition: all 0.3s ease;
+}
+
+.about-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(74, 47, 162, 0.15);
+}
+
+
+.about-intro {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.about-image {
+  flex: 1;
+  min-width: 240px;
+  max-width: 280px;
+  text-align: center;
+}
+
+.about-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #b280ff;
+  box-shadow: 0 4px 10px rgba(74, 47, 162, 0.2);
+}
+
+.about-info {
+  margin-top: 15px;
+}
+
+.about-info h2 {
+  font-size: 1.3rem;
+  color: #4a2fa2;
+}
+
+.about-info .role {
+  color: #6b4edb;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.about-text {
+  flex: 2;
+}
+
+
+.icon {
+  color: #4a2fa2;
+  margin-right: 8px;
+  vertical-align: middle;
+}
+
+.icon-sm {
+  color: #6b4edb;
+  margin-right: 6px;
+  vertical-align: middle;
+}
+
+h2, h3, h4 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+h2 {
+  font-size: 1.8rem;
+  color: #4a2fa2;
+}
+
+h3 {
+  text-transform: uppercase;
+  border-bottom: 2px solid #6b4edb;
+  display: inline-flex;
+  padding-bottom: 4px;
+  font-size: 1.3rem;
+  color: #4a2fa2;
+}
+
+h4 {
+  font-size: 1.1rem;
+  color: #4a2fa2;
+}
+
+
+.intro {
+  color: #6b4edb;
+  font-size: 1.05rem;
+}
+
+.highlight {
+  color: #b280ff;
+  font-weight: 600;
+}
+
+.date {
+  font-style: italic;
+  color: #8c77d9;
+  margin-bottom: 5px;
+}
+
+
+ul {
+  padding-left: 20px;
+  list-style-type: disc;
+}
+
+li {
+  margin-bottom: 8px;
+  color: #4a2fa2;
+}
+
+/* Responsiveness */
+@media (max-width: 768px) {
+  .about-intro {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .about-text h2 {
+    justify-content: center;
+  }
+}
